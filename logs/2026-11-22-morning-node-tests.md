@@ -2,7 +2,7 @@
 
 **备用官网：** https://pw26up.com
 
-**客户端发布页：** https://pw6688.com
+**发布页：** https://pw6688.com
 
 **电报：[https://t.me/paraworldvpn](https://t.me/paraworldvpn)**  
 **YouTube：[阿飞笔记（官方客服阿飞）](https://www.youtube.com/@afeibiji)**  
