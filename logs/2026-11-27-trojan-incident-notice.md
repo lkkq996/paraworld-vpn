@@ -2,7 +2,7 @@
 
 **备用官网：** https://pw26up.com
 
-**客户端发布页：** https://pw6688.com
+**发布页：** https://pw6688.com
 
 > **【已处理｜2026年11月28日】**
 > 本次节点故障已处理完成。请升级至 **1.1.0**，刷新节点列表后选择当前可用节点连接；新版支持 **REALITY 协议节点**。符合条件的订阅及试用账号统一增加7天使用时长，详情见 [notice](https://github.com/lkkq996/paraworld-vpn/issues/9)
