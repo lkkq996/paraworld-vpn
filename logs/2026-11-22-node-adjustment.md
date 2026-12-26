@@ -1,4 +1,9 @@
-**官网：[https://paraworldlink.com](https://paraworldlink.com)**
+**官网：** https://pw26go.com
+
+**备用官网：** https://pw26up.com
+
+**客户端发布页：** https://pw6688.com
+
 
 # 日本、韩国节点下线及加拿大、以色列节点替换报告
 
