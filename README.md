@@ -1,3 +1,9 @@
+**官网：** https://pw26go.com
+
+**备用官网：** https://pw26up.com
+
+**客户端发布页：** https://pw6688.com
+
 # ParaWorld VPN｜平行世界VPN｜免费试用3天
 
 **看 YouTube、用 ChatGPT、浏览海外网站，打开更大的网络世界。**
@@ -27,9 +33,9 @@ ParaWorld VPN（平行世界）提供全球多地区节点，电脑、手机一�
 
 ## 立即开始
 
-**[前往 ParaWorld 官网，免费试用3天 →](https://paraworldlink.com)**
+**[前往 ParaWorld 官网，免费试用3天 →](https://pw26go.com)**
 
-官网地址：`https://paraworldlink.com`（可复制到浏览器打开）
+官网地址：`https://pw26go.com`（可复制到浏览器打开）
 
 **YouTube 频道**：[阿飞笔记（@afeibiji）](https://www.youtube.com/@afeibiji)
 
