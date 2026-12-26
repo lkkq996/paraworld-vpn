@@ -2,7 +2,7 @@
 
 **备用官网：** https://pw26up.com
 
-**客户端发布页：** https://pw6688.com
+**发布页：** https://pw6688.com
 
 # ParaWorld VPN｜平行世界VPN｜免费试用3天
 
